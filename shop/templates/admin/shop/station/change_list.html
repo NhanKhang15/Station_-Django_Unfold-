@@ -1,0 +1,20 @@
+{% extends "admin/change_list.html" %}
+{% load i18n %}
+
+{% block content %}
+
+{% include "admin/shop/station/partials/_list_styles.html" %}
+
+{{ block.super }}
+
+<!-- ======== Dashboard Content ======== -->
+<div class="dk-dashboard">
+    {% include "admin/shop/station/partials/_list_header.html" %}
+    {% include "admin/shop/station/partials/_list_cards.html" %}
+    {% include "admin/shop/station/partials/_list_table.html" %}
+</div>
+
+{% include "admin/shop/station/partials/_list_modal.html" %}
+{% include "admin/shop/station/partials/_list_scripts.html" %}
+
+{% endblock %}
